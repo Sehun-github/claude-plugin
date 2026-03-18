@@ -1,0 +1,16 @@
+{
+  "name": "linear-calendar",
+  "description": "Linear issue tracker + Calendar integration for Claude Code. Includes daily standup briefings, weekly planning, sprint creation, overdue detection, and meeting prep — powered by Linear MCP, Calendar MCP, and Todo MCP.",
+  "author": {
+    "name": "Sehun-github",
+    "url": "https://github.com/Sehun-github"
+  },
+  "mcpDependencies": ["calendar", "todo", "linear"],
+  "skills": [
+    "daily-standup",
+    "weekly-plan",
+    "sprint-create",
+    "overdue-check",
+    "meeting-prep"
+  ]
+}

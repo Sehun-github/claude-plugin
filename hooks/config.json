@@ -1,0 +1,35 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__linear__create_issue",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '✅ Issue created — run /overdue-check or conflict-detector to check for deadline conflicts'"
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__calendar__create_event",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '📅 Calendar event added'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__linear__delete_issue",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '⚠️  Deleting this issue will also remove its linked calendar event'"
+          }
+        ]
+      }
+    ]
+  }
+}
