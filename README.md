@@ -15,11 +15,11 @@ This plugin requires the following MCP servers:
 
 | Command | Description |
 |---------|-------------|
-| `/daily-standup` | Today's briefing: calendar events + Linear issues + todos |
-| `/weekly-plan` | This week's plan: events + deadlines organized by day |
-| `/sprint-create` | Input sprint goal → bulk create issues + calendar events |
-| `/overdue-check` | Detect overdue issues, classify by severity, offer reschedule |
-| `/meeting-prep` | Auto-prepare materials for next meeting |
+| `/linear-calendar:daily-standup` | Today's briefing: calendar events + Linear issues + todos |
+| `/linear-calendar:weekly-plan` | This week's plan: events + deadlines organized by day |
+| `/linear-calendar:sprint-create` | Input sprint goal → bulk create issues + calendar events |
+| `/linear-calendar:overdue-check` | Detect overdue issues, classify by severity, offer reschedule |
+| `/linear-calendar:meeting-prep` | Auto-prepare materials for next meeting |
 
 ## Agents
 
